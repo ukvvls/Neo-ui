@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080a12"><title>NEO UI 27 — Liquid Edition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wallpaper"></div><div class="grain"></div>
+<main class="phone" id="phone">
+  <div class="dynamic-island" id="island"><span class="island-dot"></span><span id="islandText">NEO UI</span><span class="island-wave">•••</span></div>
+  <div class="statusbar"><span id="statusTime">9:41</span><span class="status-right">▮▮▮ <span>◉</span> ▰</span></div>
+
+  <section class="lockscreen" id="lockscreen">
+    <div class="lock-top"><span id="lockDate">MONDAY, NOV 30</span><span>◉</span></div>
+    <div class="lock-weather"><span>☀</span> 24° <small>طنطا · مشمس</small></div>
+    <div class="lock-time" id="lockTime">9:41</div>
+    <div class="lock-subtitle">A beautiful day awaits.</div>
+    <div class="lock-notifications glass"><div class="notif-head"><b>مركز الإشعارات</b><span>الآن</span></div><div class="notif-row"><span class="notif-app">✦</span><div><b>مرحباً بك في NEO UI</b><p>اكتشف تجربة Liquid Glass الجديدة.</p></div></div></div>
+    <div class="lock-controls"><button class="lock-control" id="lockTorch">◉</button><div class="swipe-hint"><span>اسحب للأعلى لفتح القفل</span><i></i></div><button class="lock-control" id="lockCamera">◎</button></div>
+  </section>
+
+  <section class="homescreen hidden" id="homescreen">
+    <header class="home-header"><div><div class="eyebrow">MONDAY, NOVEMBER 30</div><div class="greeting">Good morning<span>.</span></div></div><button class="profile glass" data-open="settings">N</button></header>
+    <div class="hero-widget glass"><div class="hero-left"><span class="sun">☀</span><div><strong>24°</strong><small>مشمس في طنطا</small></div></div><div class="hero-right"><b>الطقس اليوم</b><small>أجواء لطيفة طوال اليوم</small><span class="weather-high">H: 27°　L: 18°</span></div></div>
+    <div class="widget-pair">
+      <div class="mini-widget glass"><div class="mini-top"><span>التقويم</span><span>•••</span></div><b class="calendar-number">30</b><small>نوفمبر · الاثنين</small></div>
+      <div class="mini-widget glass focus-widget"><div class="mini-top"><span>حالة النظام</span><span class="green-dot"></span></div><b class="focus-number">98<span>%</span></b><small>الأداء ممتاز</small></div>
+    </div>
+    <div class="apps-heading"><span>التطبيقات</span><span>مكتبة التطبيقات　⌕</span></div>
+    <div class="app-grid">
+      <button class="app" data-open="ai"><span class="app-icon icon-ai">✦</span><small>NEO AI</small></button>
+      <button class="app" data-open="settings"><span class="app-icon icon-settings">⚙</span><small>الإعدادات</small></button>
+      <button class="app" data-open="browser"><span class="app-icon icon-safari"><span class="compass">◉</span></span><small>Safari</small></button>
+      <button class="app" data-open="photos"><span class="app-icon icon-photos">✿</span><small>الصور</small></button>
+      <button class="app" data-open="notes"><span class="app-icon icon-notes">▤</span><small>الملاحظات</small></button>
+      <button class="app" data-open="calculator"><span class="app-icon icon-calc">＋</span><small>الحاسبة</small></button>
+      <button class="app" data-open="music"><span class="app-icon icon-music">♫</span><small>الموسيقى</small></button>
+      <button class="app" data-open="clock"><span class="app-icon icon-clock">◷</span><small>الساعة</small></button>
+    </div>
+    <div class="dock glass"><button data-open="phone"><span class="app-icon icon-phone">⌕</span></button><button data-open="messages"><span class="app-icon icon-message">●</span></button><button data-open="browser"><span class="app-icon icon-safari">◉</span></button><button data-open="photos"><span class="app-icon icon-photos">✿</span></button></div>
+  </section>
+
+  <section class="app-screen hidden" id="appScreen"><header class="app-header"><button class="app-back" id="appBack">‹</button><div><small>NEO SYSTEM APP</small><b id="appTitle">التطبيق</b></div><button class="app-menu" id="appMenu">•••</button></header><div class="app-body" id="appBody"></div></section>
+
+  <section class="control-center hidden" id="controlCenter">
+    <div class="cc-handle"></div><div class="cc-header"><div><small id="ccDate">الاثنين، 30 نوفمبر</small><b id="ccTime">9:41</b></div><button id="ccDone">✓</button></div>
+    <div class="cc-grid">
+      <button class="cc-tile selected" data-switch="wifi"><i>◉</i><span><b>Wi-Fi</b><small>متصل</small></span></button>
+      <button class="cc-tile selected" data-switch="bluetooth"><i>ᛒ</i><span><b>Bluetooth</b><small>تشغيل</small></span></button>
+      <button class="cc-tile" data-switch="airplane"><i>✈</i><span><b>وضع الطيران</b><small>إيقاف</small></span></button>
+      <button class="cc-tile selected" data-switch="focus"><i>◐</i><span><b>التركيز</b><small>شخصي</small></span></button>
+    </div>
+    <div class="cc-slider glass"><label>☼　 السطوع</label><input id="brightness" type="range" min="35" max="120" value="100"></div>
+    <div class="cc-slider glass"><label>♫　 الصوت</label><input type="range" min="0" max="100" value="70"></div>
+    <div class="cc-bottom"><button id="ccSettings">⚙ الإعدادات</button><span>NEO UI 27 · Liquid Edition</span></div>
+  </section>
+  <div class="app-switcher hidden" id="switcher"><div class="switch-card glass"><span>NEO UI 27</span><b>لا توجد تطبيقات أخرى</b><button id="switcherClose">تم</button></div></div>
+  <nav class="home-indicator"><button id="navRecent" aria-label="التطبيقات المفتوحة"></button><button id="navHome" aria-label="الرئيسية"></button><button id="navBack" aria-label="رجوع"></button></nav>
+  <div class="toast" id="toast"></div>
+</main>
+<script src="app.js"></script>
+</body></html>
